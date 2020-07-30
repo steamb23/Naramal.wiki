@@ -1,4 +1,11 @@
-# 클래스 / Class
+# 사용법
 
-* [Naramal.Hangul](Naramal.Hangul)
-* [Naramal.Josa](Naramal.Josa)
+* [Naramal.Hangul](Naramal.Hangul#개요)
+* [Naramal.Josa](Naramal.Josa#개요)
+
+---
+
+# How to use
+
+* [Naramal.Hangul](Naramal.Hangul#summary)
+* [Naramal.Josa](Naramal.Josa#summary)
