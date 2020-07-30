@@ -1,6 +1,6 @@
 # 사용법
 
-[Read in english](#How-to-use)
+[Read in english](#how-to-use)
 
 이 위키에서는 '나라말'의 클래스 구조와 사용법을 설명합니다.
 
