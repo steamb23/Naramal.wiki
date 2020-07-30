@@ -1,11 +1,11 @@
 # 사용법
 
-* [Naramal.Hangul](Naramal.Hangul#개요)
-* [Naramal.Josa](Naramal.Josa#개요)
+* [Naramal.Hangul](Naramal.Hangul)
+* [Naramal.Josa](Naramal.Josa)
 
 ---
 
 # How to use
 
-* [Naramal.Hangul](Naramal.Hangul#summary)
-* [Naramal.Josa](Naramal.Josa#summary)
+* [Naramal.Hangul](Naramal.Hangul)
+* [Naramal.Josa](Naramal.Josa)
