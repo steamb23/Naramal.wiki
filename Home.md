@@ -7,6 +7,8 @@
 * [Naramal.Hangul](../Naramal.Hangul)
 * [Naramal.Josa](../Naramal.Hangul)
 
+---
+
 # How to use
 
 [한글로 읽기](#사용법)
