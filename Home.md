@@ -5,7 +5,7 @@
 이 위키에서는 '나라말'의 클래스 구조와 사용법을 설명합니다.
 
 * [Naramal.Hangul](Naramal.Hangul)
-* [Naramal.Josa](Naramal.Hangul)
+* [Naramal.Josa](Naramal.Josa)
 
 ---
 
@@ -15,5 +15,5 @@
 
 This wiki describes the class structure and usage of the language.
 
-* [Naramal.Hangul](../Naramal.Hangul)
-* [Naramal.Josa](../Naramal.Hangul)
+* [Naramal.Hangul](Naramal.Hangul)
+* [Naramal.Josa](Naramal.Josa)
