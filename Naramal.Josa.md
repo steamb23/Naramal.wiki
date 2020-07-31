@@ -71,7 +71,24 @@ Josa.Format("나는 {0:으로/로} 간다.", text);
 
 ## 특수 사용법
 
+### 문화권 지정
+
+특정 문화권의 날짜 및 숫자 서식을 사용해야하면 Josa 클래스 인스턴스 생성시 `CultureInfo` 형식의 참조를 넘겨주면됩니다.
+
+```
+var josaCulture = new Josa(CultureInfo.CurrentCulture);
+
+josaCulture.Interpolation($"{text:은/는} {now}에 수확되었습니다.");
+```
+
+인스턴스를 유지할 필요가 없다면 다음과 같이 사용가능합니다. 메서드 내부에서 인스턴스를 생성한 뒤 폐기하므로 참고하세요.
+
+```
+Josa.Interpolation(CultureInfo.CurrentCulture, $"{text:은/는} {now}에 수확되었습니다.");
+```
+
 ### 수동 방식
+
 비효율적인 방법이지만 필요한 경우 사용할 수 있도록 기술하였습니다. 별다른 이유가 없다면 일반적인 서식 문자열이나 문자열 보간을 사용하시는 것을 추천합니다. `Interpolation` 메서드나 `Format` 메서드는 내부적으로 `Process` 메서드를 사용하며 그 내부에서는 `Select` 메서드를 호출해 결합될 조사/접미사를 선택합니다.
 
 ```
